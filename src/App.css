@@ -31,8 +31,9 @@
 }
 
 .growth-map-note {
-	top: 18px;
-	left: 18px;
+	top: 98px;
+	right: 18px;
+	left: auto;
 	max-width: 320px;
 	padding: 16px 18px 14px;
 	border-radius: 18px 14px 20px 12px;
@@ -163,6 +164,10 @@
 		left: 12px;
 		right: 12px;
 		width: auto;
+	}
+
+	.growth-map-note {
+		top: 12px;
 	}
 
 	.growth-map-legend {

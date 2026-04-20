@@ -43,7 +43,7 @@ const GrowthMap = () => {
     .slice(0, 3);
 
   const filterOptions = [
-    { key: "ALL", label: "All " },
+    { key: "ALL", label: "All" },
     { key: "HIGH", label: "High" },
     { key: "MEDIUM", label: "Medium" },
     { key: "LOW", label: "Low" },
